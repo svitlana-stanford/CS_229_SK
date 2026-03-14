@@ -1,0 +1,74 @@
+config {
+  type: "operations",
+  hasOutput: true,
+  schema: "eth_ml",
+  name: "selector_action_family_semibroad_v2",
+  description: "Versioned 6-class semibroad action-family remap derived from the canonical 17-family selector taxonomy. Consumed by model_features_v2_jan_2024 to produce action_family_semibroad_id."
+}
+
+CREATE OR REPLACE TABLE `project-86010ad2-aca7-4880-9f2.eth_ml.selector_action_family_semibroad_v2` AS
+
+WITH source AS (
+  SELECT
+    selector,
+    name,
+    action_family_id AS source_action_family_id,
+    CASE action_family_id
+      WHEN 0 THEN 'unknown'
+      WHEN 1 THEN 'transfer'
+      WHEN 2 THEN 'approval'
+      WHEN 3 THEN 'swap'
+      WHEN 4 THEN 'bridge'
+      WHEN 5 THEN 'lending'
+      WHEN 6 THEN 'wrap'
+      WHEN 7 THEN 'multicall'
+      WHEN 8 THEN 'nft_transfer'
+      WHEN 9 THEN 'nft_mint'
+      WHEN 10 THEN 'liquidity'
+      WHEN 11 THEN 'staking'
+      WHEN 12 THEN 'account_abstraction'
+      WHEN 13 THEN 'router_generic'
+      WHEN 14 THEN 'native_transfer'
+      WHEN 15 THEN 'contract_empty_calldata'
+      WHEN 16 THEN 'eoa_data'
+      ELSE 'unknown'
+    END AS source_action_family_name,
+    version
+  FROM `project-86010ad2-aca7-4880-9f2.eth_ml.selector_action_family`
+),
+remapped AS (
+  SELECT
+    selector,
+    name,
+    source_action_family_id,
+    source_action_family_name,
+    CASE
+      WHEN source_action_family_id IN (0, 5, 6, 10, 11, 15, 16) THEN 0
+      WHEN source_action_family_id IN (1, 14) THEN 1
+      WHEN source_action_family_id = 2 THEN 2
+      WHEN source_action_family_id = 3 THEN 3
+      WHEN source_action_family_id IN (8, 9) THEN 4
+      WHEN source_action_family_id IN (4, 7, 12, 13) THEN 5
+      ELSE 0
+    END AS semibroad_action_family_id,
+    CASE
+      WHEN source_action_family_id IN (0, 5, 6, 10, 11, 15, 16) THEN 'unknown_opaque'
+      WHEN source_action_family_id IN (1, 14) THEN 'value_transfer'
+      WHEN source_action_family_id = 2 THEN 'authorization'
+      WHEN source_action_family_id = 3 THEN 'swap_trade'
+      WHEN source_action_family_id IN (8, 9) THEN 'nft'
+      WHEN source_action_family_id IN (4, 7, 12, 13) THEN 'meta_execution'
+      ELSE 'unknown_opaque'
+    END AS semibroad_action_family,
+    'semibroad_v2' AS version
+  FROM source
+)
+SELECT
+  selector,
+  name,
+  semibroad_action_family_id,
+  semibroad_action_family,
+  source_action_family_id,
+  source_action_family_name,
+  version
+FROM remapped;

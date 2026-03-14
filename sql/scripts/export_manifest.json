@@ -1,0 +1,183 @@
+[
+  {
+    "original_filename": "Stage 0. Raw transactions for January 2024.sql",
+    "new_filename": "01_raw_transactions_jan_2024.sql",
+    "folder": "queries/1_extract",
+    "referenced_tables": [
+      "bigquery-public-data.crypto_ethereum.transactions"
+    ],
+    "output_table": "eth_ml.tx_jan_2024"
+  },
+  {
+    "original_filename": "Stage 0.1 Initiation Base.sql",
+    "new_filename": "02_initiation_base.sql",
+    "folder": "queries/1_extract",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024"
+    ],
+    "output_table": "eth_ml.tx_jan_2024_base"
+  },
+  {
+    "original_filename": "Stage 0.2 Outcomes.sql",
+    "new_filename": "03_transaction_outcomes.sql",
+    "folder": "queries/1_extract",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024"
+    ],
+    "output_table": "eth_ml.tx_jan_2024_outcomes"
+  },
+  {
+    "original_filename": "Stage 1.3. OFAC Label Facts.sql",
+    "new_filename": "01_ofac_label_facts.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base",
+      "eth_ml.ofac"
+    ],
+    "output_table": "eth_ml.labels_ofac_jan_2024"
+  },
+  {
+    "original_filename": "Stage 1.4. OFAC Label verification.sql",
+    "new_filename": "ofac_label_check.sql",
+    "folder": "queries/validation",
+    "referenced_tables": [
+      "eth_ml.labels_ofac_jan_2024"
+    ],
+    "output_table": null
+  },
+  {
+    "original_filename": "Stage 2. Heavy senders.sql",
+    "new_filename": "02_heavy_senders.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base"
+    ],
+    "output_table": "eth_ml.heavy_senders_jan_2024"
+  },
+  {
+    "original_filename": "Stage 3. Sender minute aggregates.sql",
+    "new_filename": "03_sender_minute_aggregates.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base"
+    ],
+    "output_table": "eth_ml.sender_minute_jan_2024"
+  },
+  {
+    "original_filename": "Stage 4. Rolling 5 minute runtime features.sql",
+    "new_filename": "04_rolling_5m_features.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.sender_minute_jan_2024"
+    ],
+    "output_table": "eth_ml.sender_minute_rolling_5m_jan_2024"
+  },
+  {
+    "original_filename": "Stage 5. Behavioral tx-level thresholds.sql",
+    "new_filename": "05_behavioral_thresholds.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base",
+      "eth_ml.sender_minute_rolling_5m_jan_2024",
+      "eth_ml.heavy_senders_jan_2024"
+    ],
+    "output_table": "eth_ml.behavior_thresholds_jan_2024_tx"
+  },
+  {
+    "original_filename": "Stage 6. Behavioral proxy labels.sql",
+    "new_filename": "06_behavioral_proxy_labels.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base",
+      "eth_ml.sender_minute_rolling_5m_jan_2024",
+      "eth_ml.heavy_senders_jan_2024",
+      "eth_ml.behavior_thresholds_jan_2024_tx"
+    ],
+    "output_table": "eth_ml.labels_behavioral_jan_2024"
+  },
+  {
+    "original_filename": "Stage 7. Final labeled training dataset.sql",
+    "new_filename": "07_training_dataset.sql",
+    "folder": "queries/2_label",
+    "referenced_tables": [
+      "eth_ml.tx_jan_2024_base",
+      "eth_ml.labels_ofac_jan_2024",
+      "eth_ml.labels_behavioral_jan_2024"
+    ],
+    "output_table": "eth_ml.train_jan_2024"
+  },
+  {
+    "original_filename": "Stage 7.1 Validation.sql",
+    "new_filename": "label_distribution.sql",
+    "folder": "queries/validation",
+    "referenced_tables": [
+      "eth_ml.train_jan_2024"
+    ],
+    "output_table": null
+  },
+  {
+    "original_filename": "Stage 7.2 Validation.sql",
+    "new_filename": "behavioral_label_pct.sql",
+    "folder": "queries/validation",
+    "referenced_tables": [
+      "eth_ml.train_jan_2024"
+    ],
+    "output_table": null
+  },
+  {
+    "original_filename": "[Feature Engineering] Stage 0. Step 1.sql",
+    "new_filename": "01_initiation_features.sql",
+    "folder": "queries/3_features",
+    "referenced_tables": [
+      "eth_ml.train_jan_2024"
+    ],
+    "output_table": "eth_ml.features_initiation_jan_2024"
+  },
+  {
+    "original_filename": "[Feature Engineering] Stage 0. Step 2.sql",
+    "new_filename": "02_method_id_frequency.sql",
+    "folder": "queries/3_features",
+    "referenced_tables": [
+      "eth_ml.features_initiation_jan_2024"
+    ],
+    "output_table": "eth_ml.method_id_frequency_jan_2024"
+  },
+  {
+    "original_filename": "[Feature Engineering] Stage A - BASELINE.sql",
+    "new_filename": "03_baseline_model_features.sql",
+    "folder": "queries/3_features",
+    "referenced_tables": [
+      "eth_ml.features_initiation_jan_2024",
+      "eth_ml.method_id_frequency_jan_2024"
+    ],
+    "output_table": "eth_ml.model_features_final_jan_2024"
+  },
+  {
+    "original_filename": "[Feature Engineering] Stage B - LAG.sql",
+    "new_filename": "04_model_features_v2_lag.sql",
+    "folder": "queries/3_features",
+    "referenced_tables": [
+      "eth_ml.features_initiation_jan_2024",
+      "eth_ml.method_id_frequency_jan_2024"
+    ],
+    "output_table": "eth_ml.model_features_v2_jan_2024"
+  },
+  {
+    "original_filename": "[GRU] Step 1 - Slim Table.sql",
+    "new_filename": "01_gru_slim_features.sql",
+    "folder": "queries/4_export",
+    "referenced_tables": [
+      "eth_ml.model_features_v2_jan_2024"
+    ],
+    "output_table": "eth_ml.gru_features_jan_2024"
+  },
+  {
+    "original_filename": "[GRU] Step 2 - Export ALL.sql",
+    "new_filename": "02_export_gru_parquet.sql",
+    "folder": "queries/4_export",
+    "referenced_tables": [
+      "eth_ml.gru_features_jan_2024"
+    ],
+    "output_table": "gs://eth_jan_2024/gru/jan2024/all/*.parquet"
+  }
+]

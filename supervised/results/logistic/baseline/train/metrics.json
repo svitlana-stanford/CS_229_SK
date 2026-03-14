@@ -1,0 +1,68 @@
+{
+  "model_type": "logistic",
+  "config": {},
+  "n_features": 12,
+  "features": [
+    "value_eth",
+    "input_len",
+    "gas",
+    "gas_price",
+    "max_fee_per_gas",
+    "max_priority_fee_per_gas",
+    "is_contract_creation",
+    "transaction_type",
+    "method_id_count",
+    "nonce",
+    "hour_of_day",
+    "day_of_week"
+  ],
+  "train_rows": 23590564,
+  "val_rows": 6705263,
+  "test_rows": 5719690,
+  "train_time_s": 19401.5,
+  "scale_pos_weight": 79.0875,
+  "val": {
+    "roc_auc": 0.7749296953057935,
+    "pr_auc": 0.2547332188953018,
+    "precision": 0.033225594022148155,
+    "recall": 0.6525669790154415,
+    "f1": 0.06323173032041075,
+    "balanced_accuracy": 0.6957747568890872,
+    "threshold": 0.5,
+    "n_total": 6705263,
+    "n_positive": 90924,
+    "n_predicted_positive": 1785792,
+    "confusion_matrix": [
+      [
+        4887881,
+        1726458
+      ],
+      [
+        31590,
+        59334
+      ]
+    ]
+  },
+  "test": {
+    "roc_auc": 0.7484204251224292,
+    "pr_auc": 0.26193417091624344,
+    "precision": 0.034174159445843594,
+    "recall": 0.5488895212136642,
+    "f1": 0.06434233048057933,
+    "balanced_accuracy": 0.6828260441105524,
+    "threshold": 0.5,
+    "n_total": 5719690,
+    "n_positive": 66773,
+    "n_predicted_positive": 1072477,
+    "confusion_matrix": [
+      [
+        4617091,
+        1035826
+      ],
+      [
+        30122,
+        36651
+      ]
+    ]
+  }
+}

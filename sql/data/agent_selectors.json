@@ -1,0 +1,1390 @@
+{
+  "schema": "selector_records.fast.v1",
+  "generatedAt": "2026-03-05",
+  "records": [
+    {
+      "selector": "0x02c205f0",
+      "name": "supplyWithPermit",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0x03b87e5f",
+      "name": "smartSwapTo",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x04e45aaf",
+      "name": "exactInputSingle",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x07ff8bfe",
+      "name": "swapAndBridgeWithAuthorization",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x08298b5a",
+      "name": "unxswapTo",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x095ea7b3",
+      "name": "approve",
+      "groups": [
+        "erc20",
+        "nfts",
+        "uniswap_v3_positions_manager",
+        "weth"
+      ]
+    },
+    {
+      "selector": "0x09b81346",
+      "name": "exactOutput",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x0c307f76",
+      "name": "dagSwapTo",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x0c49ccbe",
+      "name": "decreaseLiquidity",
+      "groups": [
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x0d58b1db",
+      "name": "transferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x0d5f0e3b",
+      "name": "uniswapV3SwapTo",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x110560ad",
+      "name": "swapAndBridge",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x137c29fe",
+      "name": "permitWitnessTransferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x13af4035",
+      "name": "setOwner",
+      "groups": [
+        "uniswap_v3_factory"
+      ]
+    },
+    {
+      "selector": "0x1458d7ad",
+      "name": "executeCallAndWithdraw",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x150b7a02",
+      "name": "onERC721Received",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0x1542ce53",
+      "name": "depositWithPermit",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x1749e1e3",
+      "name": "multicall",
+      "groups": [
+        "uniswap_multicall"
+      ]
+    },
+    {
+      "selector": "0x174dea71",
+      "name": "aggregate3Value",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0x1794958f",
+      "name": "swapAndStartBridgeTokensViaAcrossV4",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x1c58db4f",
+      "name": "wrapETH",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x1dc3017e",
+      "name": "startBridgeTokensViaAcrossV3NativeMin",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x1f0464d1",
+      "name": "multicall",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x1f7fdffa",
+      "name": "mintBatch",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x219f5d17",
+      "name": "increaseLiquidity",
+      "groups": [
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x21a3af52",
+      "name": "swapAndStartBridgeTokensViaUnit",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x2213bc0b",
+      "name": "exec",
+      "groups": [
+        "0x_swap_router"
+      ]
+    },
+    {
+      "selector": "0x22256e89",
+      "name": "swapAndStartBridgeTokensViaMegaETHBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x23b872dd",
+      "name": "transferFrom",
+      "groups": [
+        "erc20",
+        "nfts",
+        "weth"
+      ]
+    },
+    {
+      "selector": "0x24856bc3",
+      "name": "execute",
+      "groups": [
+        "uniswap_universalrouter"
+      ]
+    },
+    {
+      "selector": "0x252dba42",
+      "name": "aggregate",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0x25d374e8",
+      "name": "swapAndStartBridgeTokensViaRelay",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x26bfee04",
+      "name": "transferDeposit",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0x28832cbd",
+      "name": "swapAndStartBridgeTokensViaAcrossV3",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x2a2d80d1",
+      "name": "permit",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x2c57e884",
+      "name": "swapTokensMultipleV3ERC20ToNative",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x2c7d2db0",
+      "name": "swapAndStartBridgeTokensViaDeBridgeDln",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x2dad97d4",
+      "name": "repayWithATokens",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0x2e1a7d4d",
+      "name": "withdraw",
+      "groups": [
+        "weth"
+      ]
+    },
+    {
+      "selector": "0x2e378115",
+      "name": "fillV3Relay",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x2eb2c2d6",
+      "name": "safeBatchTransferFrom",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x2f2d783d",
+      "name": "claimReward",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0x30c48952",
+      "name": "swapAndStartBridgeTokensViaMayan",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x30f28b7a",
+      "name": "permitTransferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x3593564c",
+      "name": "execute",
+      "groups": [
+        "uniswap_universalrouter"
+      ]
+    },
+    {
+      "selector": "0x36c78516",
+      "name": "transferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x39509351",
+      "name": "increaseAllowance",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0x399542e9",
+      "name": "tryBlockAndAggregate",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0x3c423f0b",
+      "name": "withdrawToken",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0x3cc9517b",
+      "name": "swapAndStartBridgeTokensViaArbitrumBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x4019dcea",
+      "name": "swapAndStartBridgeTokensViaPolymerCCTP",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x40c10f19",
+      "name": "mint",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x414bf389",
+      "name": "exactInputSingle",
+      "groups": [
+        "uniswap_v3_swap_router"
+      ]
+    },
+    {
+      "selector": "0x42712a67",
+      "name": "swapTokensForExactTokens",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x42842e0e",
+      "name": "safeTransferFrom",
+      "groups": [
+        "nfts",
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x42966c68",
+      "name": "burn",
+      "groups": [
+        "nfts",
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x42afe79a",
+      "name": "swapAndStartBridgeTokensViaHopL1ERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x437b9116",
+      "name": "tryMulticall",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x4630a0d8",
+      "name": "swapTokensGeneric",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x4666fc80",
+      "name": "swapTokensSingleV3ERC20ToERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x46c6dfdf",
+      "name": "submitEpochRootProof",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0x472b43f3",
+      "name": "swapExactTokensForTokens",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x482c6a85",
+      "name": "swapAndStartBridgeTokensViaCBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x4f3b0759",
+      "name": "swapAndStartBridgeTokensViaCelerCircleBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x5023b4df",
+      "name": "exactOutputSingle",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x541f4f14",
+      "name": "depositFor",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x5627b1f3",
+      "name": "swapAndStartBridgeTokensViaLiFiIntentEscrow",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x56da359a",
+      "name": "swapAndBridgeWithPermit2",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x573ade81",
+      "name": "repay",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0x577f51f8",
+      "name": "speedUpV3Deposit",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x591b3d08",
+      "name": "smartSwapByInvestWithRefund",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x5ae401dc",
+      "name": "multicall",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0x5bb5d448",
+      "name": "swapAndStartBridgeTokensViaOptimismBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x5cc5e3d9",
+      "name": "createIncentive",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0x5f575529",
+      "name": "swap",
+      "groups": [
+        "metamask_swap_router"
+      ]
+    },
+    {
+      "selector": "0x5fd9ae2e",
+      "name": "swapTokensMultipleV3ERC20ToERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x606326ff",
+      "name": "swapAndStartBridgeTokensViaGasZip",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x617ba037",
+      "name": "supply",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0x63267469",
+      "name": "swapAndStartBridgeTokensViaAllBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x656a20e6",
+      "name": "depositNative",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x6902c67b",
+      "name": "deposit",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0x69328dec",
+      "name": "withdraw",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0x6a627842",
+      "name": "safeMint",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x6b20c454",
+      "name": "burnBatch",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x6b68764c",
+      "name": "swapUsingGasToken",
+      "groups": [
+        "metamask_swap_router"
+      ]
+    },
+    {
+      "selector": "0x6e067161",
+      "name": "swapAndStartBridgeTokensViaSymbiosis",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x711bc67b",
+      "name": "depositWithAuthorization",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x731133e9",
+      "name": "mint",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0x733214a3",
+      "name": "swapTokensSingleV3ERC20ToNative",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x736eac0b",
+      "name": "swapTokensMultipleV3NativeToERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x765e827f",
+      "name": "handleOps",
+      "groups": [
+        "account_abstraction",
+        "pimlico_7702"
+      ]
+    },
+    {
+      "selector": "0x76ad76fe",
+      "name": "swapAndStartBridgeTokensViaGarden",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x7ac2ff7b",
+      "name": "permit",
+      "groups": [
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x7aef642c",
+      "name": "depositV3Now",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x7b939232",
+      "name": "depositV3",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x7bf96e0a",
+      "name": "swapAndStartBridgeTokensViaGnosisBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x805e1148",
+      "name": "swapAndBridgeWithPermit",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0x82ad56cb",
+      "name": "aggregate3",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0x82e2c43f",
+      "name": "fill",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x845a101f",
+      "name": "swap",
+      "groups": [
+        "cow_swap"
+      ]
+    },
+    {
+      "selector": "0x87517c45",
+      "name": "approve",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0x88316456",
+      "name": "mint",
+      "groups": [
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0x88b7ab63",
+      "name": "receiveWithAuthorization",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0x8a7c195f",
+      "name": "enableFeeAmount",
+      "groups": [
+        "uniswap_v3_factory"
+      ]
+    },
+    {
+      "selector": "0x8b15788e",
+      "name": "unsafeDeposit",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x8d03f456",
+      "name": "swapAndStartBridgeTokensViaHopL1Native",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x8fab0663",
+      "name": "swapAndStartBridgeTokensViaCelerCircleBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x95726782",
+      "name": "swapAndStartBridgeTokensViaOmniBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x97943aa9",
+      "name": "fillRelayWithUpdatedDeposit",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0x9871efa4",
+      "name": "unxswapByOrderId",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x98d2ac62",
+      "name": "swapWrapToWithBaseRequest",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0x9c4b6dd9",
+      "name": "swapAndStartBridgeTokensViaGlacis",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x9e75aa95",
+      "name": "swapAndStartBridgeTokensViaEco",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0x9fd5a6cf",
+      "name": "permit",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xa01fe784",
+      "name": "swapAndStartBridgeTokensViaHop",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xa1671295",
+      "name": "createPool",
+      "groups": [
+        "uniswap_v3_factory"
+      ]
+    },
+    {
+      "selector": "0xa22cb465",
+      "name": "setApprovalForAll",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0xa3443faa",
+      "name": "swapAndStartBridgeTokensViaRelayDepository",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xa415bcad",
+      "name": "borrow",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0xa457c2d7",
+      "name": "decreaseAllowance",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xa6010a66",
+      "name": "swapAndStartBridgeTokensViaStargate",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xa8f66666",
+      "name": "swapAndStartBridgeTokensViaSquid",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xa9059cbb",
+      "name": "transfer",
+      "groups": [
+        "erc20",
+        "weth"
+      ]
+    },
+    {
+      "selector": "0xac9650d8",
+      "name": "multicall",
+      "groups": [
+        "across_main",
+        "across_spokepool_periphery",
+        "uniswap_v2_swaprouter",
+        "uniswap_v3_positions_manager",
+        "uniswap_v3_staker",
+        "uniswap_v3_swap_router"
+      ]
+    },
+    {
+      "selector": "0xad5425c6",
+      "name": "deposit",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0xad673d88",
+      "name": "swapAndStartBridgeTokensViaThorSwap",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xaf7060fd",
+      "name": "swapTokensSingleV3NativeToERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xb4f37581",
+      "name": "swapAndStartBridgeTokensViaPolygonBridge",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xb5ada6e4",
+      "name": "endIncentive",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0xb858183f",
+      "name": "exactInput",
+      "groups": [
+        "uniswap_v2_swaprouter"
+      ]
+    },
+    {
+      "selector": "0xb8815477",
+      "name": "unxswapToWithBaseRequest",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0xb88d4fde",
+      "name": "safeTransferFrom",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0xbabb6aac",
+      "name": "speedUpDeposit",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0xbce38bd7",
+      "name": "tryAggregate",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0xc04b8d59",
+      "name": "exactInput",
+      "groups": [
+        "uniswap_v3_swap_router"
+      ]
+    },
+    {
+      "selector": "0xc3077fa9",
+      "name": "blockAndAggregate",
+      "groups": [
+        "multicall3"
+      ]
+    },
+    {
+      "selector": "0xc7523d79",
+      "name": "claimSequencerRewards",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0xc92192a6",
+      "name": "deposit",
+      "groups": [
+        "across_spokepool_verifier"
+      ]
+    },
+    {
+      "selector": "0xca360ae0",
+      "name": "swapAndStartBridgeTokensViaHopL2Native",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xcc53287f",
+      "name": "lockdown",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0xcd48728d",
+      "name": "startBridgeTokensViaAcrossV3ERC20Packed",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xcf092995",
+      "name": "transferWithAuthorization",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xd0e30db0",
+      "name": "deposit",
+      "groups": [
+        "weth"
+      ]
+    },
+    {
+      "selector": "0xd24c2325",
+      "name": "startBridgeTokensViaAcrossV3ERC20Min",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xd2aca1a4",
+      "name": "depositWithPermit2",
+      "groups": [
+        "across_spokepool_periphery"
+      ]
+    },
+    {
+      "selector": "0xd40e64cc",
+      "name": "swapAndStartBridgeTokensViaHopL2ERC20",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xd505accf",
+      "name": "permit",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xd768df6e",
+      "name": "claimProverRewards",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0xd9caed12",
+      "name": "withdraw",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xdb3e2198",
+      "name": "exactOutputSingle",
+      "groups": [
+        "uniswap_v3_swap_router"
+      ]
+    },
+    {
+      "selector": "0xdeff4b24",
+      "name": "fillRelay",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0xdf834e15",
+      "name": "startBridgeTokensViaAcrossV3NativePacked",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xe10c04c1",
+      "name": "swapAndStartBridgeTokensViaGlacis",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xe3ee160e",
+      "name": "transferWithAuthorization",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xe8eda9df",
+      "name": "deposit",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0xe99bfa95",
+      "name": "smartSwapByInvest",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0xea86bd46",
+      "name": "depositNow",
+      "groups": [
+        "across_main"
+      ]
+    },
+    {
+      "selector": "0xedd9444b",
+      "name": "permitTransferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    },
+    {
+      "selector": "0xee3314a1",
+      "name": "swapAndStartBridgeTokensViaChainflip",
+      "groups": [
+        "lifi_diamond"
+      ]
+    },
+    {
+      "selector": "0xee3b8dc2",
+      "name": "initiateWithdraw",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0xee3e210b",
+      "name": "repayWithPermit",
+      "groups": [
+        "aave_v3_pool"
+      ]
+    },
+    {
+      "selector": "0xef55bec6",
+      "name": "receiveWithAuthorization",
+      "groups": [
+        "usdc_extra"
+      ]
+    },
+    {
+      "selector": "0xf242432a",
+      "name": "safeTransferFrom",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0xf28c0498",
+      "name": "exactOutput",
+      "groups": [
+        "uniswap_v3_swap_router"
+      ]
+    },
+    {
+      "selector": "0xf2c42696",
+      "name": "dagSwapByOrderId",
+      "groups": [
+        "dexrouter_okx_like"
+      ]
+    },
+    {
+      "selector": "0xf2d2909b",
+      "name": "stakeToken",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0xf5298aca",
+      "name": "burn",
+      "groups": [
+        "nfts"
+      ]
+    },
+    {
+      "selector": "0xf549ab42",
+      "name": "unstakeToken",
+      "groups": [
+        "uniswap_v3_staker"
+      ]
+    },
+    {
+      "selector": "0xf85494de",
+      "name": "finalizeWithdraw",
+      "groups": [
+        "aztec_rollup_sequencer"
+      ]
+    },
+    {
+      "selector": "0xfc6f7865",
+      "name": "collect",
+      "groups": [
+        "uniswap_v3_positions_manager"
+      ]
+    },
+    {
+      "selector": "0xfe8ec1a7",
+      "name": "permitWitnessTransferFrom",
+      "groups": [
+        "uniswap_permit2"
+      ]
+    }
+  ],
+  "selectorIndex": {
+    "0x02c205f0": 0,
+    "0x03b87e5f": 1,
+    "0x04e45aaf": 2,
+    "0x07ff8bfe": 3,
+    "0x08298b5a": 4,
+    "0x095ea7b3": 5,
+    "0x09b81346": 6,
+    "0x0c307f76": 7,
+    "0x0c49ccbe": 8,
+    "0x0d58b1db": 9,
+    "0x0d5f0e3b": 10,
+    "0x110560ad": 11,
+    "0x137c29fe": 12,
+    "0x13af4035": 13,
+    "0x1458d7ad": 14,
+    "0x150b7a02": 15,
+    "0x1542ce53": 16,
+    "0x1749e1e3": 17,
+    "0x174dea71": 18,
+    "0x1794958f": 19,
+    "0x1c58db4f": 20,
+    "0x1dc3017e": 21,
+    "0x1f0464d1": 22,
+    "0x1f7fdffa": 23,
+    "0x219f5d17": 24,
+    "0x21a3af52": 25,
+    "0x2213bc0b": 26,
+    "0x22256e89": 27,
+    "0x23b872dd": 28,
+    "0x24856bc3": 29,
+    "0x252dba42": 30,
+    "0x25d374e8": 31,
+    "0x26bfee04": 32,
+    "0x28832cbd": 33,
+    "0x2a2d80d1": 34,
+    "0x2c57e884": 35,
+    "0x2c7d2db0": 36,
+    "0x2dad97d4": 37,
+    "0x2e1a7d4d": 38,
+    "0x2e378115": 39,
+    "0x2eb2c2d6": 40,
+    "0x2f2d783d": 41,
+    "0x30c48952": 42,
+    "0x30f28b7a": 43,
+    "0x3593564c": 44,
+    "0x36c78516": 45,
+    "0x39509351": 46,
+    "0x399542e9": 47,
+    "0x3c423f0b": 48,
+    "0x3cc9517b": 49,
+    "0x4019dcea": 50,
+    "0x40c10f19": 51,
+    "0x414bf389": 52,
+    "0x42712a67": 53,
+    "0x42842e0e": 54,
+    "0x42966c68": 55,
+    "0x42afe79a": 56,
+    "0x437b9116": 57,
+    "0x4630a0d8": 58,
+    "0x4666fc80": 59,
+    "0x46c6dfdf": 60,
+    "0x472b43f3": 61,
+    "0x482c6a85": 62,
+    "0x4f3b0759": 63,
+    "0x5023b4df": 64,
+    "0x541f4f14": 65,
+    "0x5627b1f3": 66,
+    "0x56da359a": 67,
+    "0x573ade81": 68,
+    "0x577f51f8": 69,
+    "0x591b3d08": 70,
+    "0x5ae401dc": 71,
+    "0x5bb5d448": 72,
+    "0x5cc5e3d9": 73,
+    "0x5f575529": 74,
+    "0x5fd9ae2e": 75,
+    "0x606326ff": 76,
+    "0x617ba037": 77,
+    "0x63267469": 78,
+    "0x656a20e6": 79,
+    "0x6902c67b": 80,
+    "0x69328dec": 81,
+    "0x6a627842": 82,
+    "0x6b20c454": 83,
+    "0x6b68764c": 84,
+    "0x6e067161": 85,
+    "0x711bc67b": 86,
+    "0x731133e9": 87,
+    "0x733214a3": 88,
+    "0x736eac0b": 89,
+    "0x765e827f": 90,
+    "0x76ad76fe": 91,
+    "0x7ac2ff7b": 92,
+    "0x7aef642c": 93,
+    "0x7b939232": 94,
+    "0x7bf96e0a": 95,
+    "0x805e1148": 96,
+    "0x82ad56cb": 97,
+    "0x82e2c43f": 98,
+    "0x845a101f": 99,
+    "0x87517c45": 100,
+    "0x88316456": 101,
+    "0x88b7ab63": 102,
+    "0x8a7c195f": 103,
+    "0x8b15788e": 104,
+    "0x8d03f456": 105,
+    "0x8fab0663": 106,
+    "0x95726782": 107,
+    "0x97943aa9": 108,
+    "0x9871efa4": 109,
+    "0x98d2ac62": 110,
+    "0x9c4b6dd9": 111,
+    "0x9e75aa95": 112,
+    "0x9fd5a6cf": 113,
+    "0xa01fe784": 114,
+    "0xa1671295": 115,
+    "0xa22cb465": 116,
+    "0xa3443faa": 117,
+    "0xa415bcad": 118,
+    "0xa457c2d7": 119,
+    "0xa6010a66": 120,
+    "0xa8f66666": 121,
+    "0xa9059cbb": 122,
+    "0xac9650d8": 123,
+    "0xad5425c6": 124,
+    "0xad673d88": 125,
+    "0xaf7060fd": 126,
+    "0xb4f37581": 127,
+    "0xb5ada6e4": 128,
+    "0xb858183f": 129,
+    "0xb8815477": 130,
+    "0xb88d4fde": 131,
+    "0xbabb6aac": 132,
+    "0xbce38bd7": 133,
+    "0xc04b8d59": 134,
+    "0xc3077fa9": 135,
+    "0xc7523d79": 136,
+    "0xc92192a6": 137,
+    "0xca360ae0": 138,
+    "0xcc53287f": 139,
+    "0xcd48728d": 140,
+    "0xcf092995": 141,
+    "0xd0e30db0": 142,
+    "0xd24c2325": 143,
+    "0xd2aca1a4": 144,
+    "0xd40e64cc": 145,
+    "0xd505accf": 146,
+    "0xd768df6e": 147,
+    "0xd9caed12": 148,
+    "0xdb3e2198": 149,
+    "0xdeff4b24": 150,
+    "0xdf834e15": 151,
+    "0xe10c04c1": 152,
+    "0xe3ee160e": 153,
+    "0xe8eda9df": 154,
+    "0xe99bfa95": 155,
+    "0xea86bd46": 156,
+    "0xedd9444b": 157,
+    "0xee3314a1": 158,
+    "0xee3b8dc2": 159,
+    "0xee3e210b": 160,
+    "0xef55bec6": 161,
+    "0xf242432a": 162,
+    "0xf28c0498": 163,
+    "0xf2c42696": 164,
+    "0xf2d2909b": 165,
+    "0xf5298aca": 166,
+    "0xf549ab42": 167,
+    "0xf85494de": 168,
+    "0xfc6f7865": 169,
+    "0xfe8ec1a7": 170
+  }
+}

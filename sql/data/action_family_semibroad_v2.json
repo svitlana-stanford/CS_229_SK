@@ -1,0 +1,104 @@
+{
+  "schema": "action_family_taxonomy.semibroad.v2",
+  "generatedAt": "2026-03-13",
+  "status": "candidate_not_wired",
+  "sourceSelectorFile": "sql/data/agent_selectors_fast.json",
+  "sourceReferenceQuery": "sql/queries/0_reference/01_selector_action_family.sql",
+  "notes": [
+    "This is a proposed 6-class semibroad taxonomy derived from semibroad_v1 after removing the weakest learned classes in the GRU results.",
+    "portfolio_ops is folded into unknown_opaque because lending, wrap, liquidity, and staking were too heterogeneous for one class.",
+    "bridge_crosschain is folded into meta_execution because support was effectively zero and bridge calls behave more like routed wrappers than a stable standalone semantic class in this dataset."
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "name": "unknown_opaque",
+      "description": "Fallback, admin, callback, unresolved contract calls, structural non-semantic payloads, and dropped portfolio-management operations.",
+      "source_action_family_ids": [0, 5, 6, 10, 11, 15, 16],
+      "source_action_family_names": [
+        "unknown",
+        "lending",
+        "wrap",
+        "liquidity",
+        "staking",
+        "contract_empty_calldata",
+        "eoa_data"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "value_transfer",
+      "description": "Direct native or token value movement.",
+      "source_action_family_ids": [1, 14],
+      "source_action_family_names": ["transfer", "native_transfer"]
+    },
+    {
+      "id": 2,
+      "name": "authorization",
+      "description": "Allowance, operator, and permit-style authorization changes.",
+      "source_action_family_ids": [2],
+      "source_action_family_names": ["approval"]
+    },
+    {
+      "id": 3,
+      "name": "swap_trade",
+      "description": "Asset-exchange intent on DEX or routing venues.",
+      "source_action_family_ids": [3],
+      "source_action_family_names": ["swap"]
+    },
+    {
+      "id": 4,
+      "name": "nft",
+      "description": "NFT movement and lifecycle actions.",
+      "source_action_family_ids": [8, 9],
+      "source_action_family_names": ["nft_transfer", "nft_mint"]
+    },
+    {
+      "id": 5,
+      "name": "meta_execution",
+      "description": "Batching, account abstraction, generic execution wrappers, and bridge-style routed cross-chain calls.",
+      "source_action_family_ids": [4, 7, 12, 13],
+      "source_action_family_names": ["bridge", "multicall", "account_abstraction", "router_generic"]
+    }
+  ],
+  "source_action_family_to_semibroad": {
+    "0": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "1": { "semibroad_id": 1, "semibroad_name": "value_transfer" },
+    "2": { "semibroad_id": 2, "semibroad_name": "authorization" },
+    "3": { "semibroad_id": 3, "semibroad_name": "swap_trade" },
+    "4": { "semibroad_id": 5, "semibroad_name": "meta_execution" },
+    "5": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "6": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "7": { "semibroad_id": 5, "semibroad_name": "meta_execution" },
+    "8": { "semibroad_id": 4, "semibroad_name": "nft" },
+    "9": { "semibroad_id": 4, "semibroad_name": "nft" },
+    "10": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "11": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "12": { "semibroad_id": 5, "semibroad_name": "meta_execution" },
+    "13": { "semibroad_id": 5, "semibroad_name": "meta_execution" },
+    "14": { "semibroad_id": 1, "semibroad_name": "value_transfer" },
+    "15": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "16": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" }
+  },
+  "structural_override_map": {
+    "native_transfer": {
+      "source_action_family_id": 14,
+      "semibroad_id": 1,
+      "semibroad_name": "value_transfer"
+    },
+    "contract_empty_calldata": {
+      "source_action_family_id": 15,
+      "semibroad_id": 0,
+      "semibroad_name": "unknown_opaque"
+    },
+    "eoa_data": {
+      "source_action_family_id": 16,
+      "semibroad_id": 0,
+      "semibroad_name": "unknown_opaque"
+    }
+  },
+  "recommended_modeling_use": {
+    "prediction_target": "Use the 6-class semibroad taxonomy as the AF head target.",
+    "paper_framing": "Describe this as a follow-up compression of semibroad_v1 that removes the weakest learned semantic classes after empirical evaluation."
+  }
+}

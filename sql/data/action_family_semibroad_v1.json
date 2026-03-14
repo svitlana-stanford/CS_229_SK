@@ -1,0 +1,141 @@
+{
+  "schema": "action_family_taxonomy.semibroad.v1",
+  "generatedAt": "2026-03-12",
+  "status": "candidate_not_wired",
+  "sourceSelectorFile": "sql/data/agent_selectors_fast.json",
+  "sourceReferenceQuery": "sql/queries/0_reference/01_selector_action_family.sql",
+  "notes": [
+    "This is a proposed 8-class semi-broad taxonomy intended to replace the 5-class GRU remap without discarding key semantic distinctions.",
+    "It is designed to be applied on top of the existing 17-class selector_action_family taxonomy plus the three structural overrides used in 04_model_features_v2_lag.sql.",
+    "It keeps authorization, swap/bridge, and meta-execution separate to avoid the transfer-sink and infra-sink behavior seen in the 5-class remap."
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "name": "unknown_opaque",
+      "description": "Fallback, admin, callback, unresolved contract calls, and structural non-semantic payload patterns.",
+      "source_action_family_ids": [0, 15, 16],
+      "source_action_family_names": ["unknown", "contract_empty_calldata", "eoa_data"],
+      "example_selectors": ["0x13af4035", "0x150b7a02", "0x8a7c195f", "0xc7523d79", "0xd768df6e"]
+    },
+    {
+      "id": 1,
+      "name": "value_transfer",
+      "description": "Direct native or token value movement.",
+      "source_action_family_ids": [1, 14],
+      "source_action_family_names": ["transfer", "native_transfer"],
+      "example_selectors": ["0x0d58b1db", "0x23b872dd", "0xa9059cbb", "0xcf092995", "0xe3ee160e"]
+    },
+    {
+      "id": 2,
+      "name": "authorization",
+      "description": "Allowance, operator, and permit-style authorization changes.",
+      "source_action_family_ids": [2],
+      "source_action_family_names": ["approval"],
+      "example_selectors": ["0x095ea7b3", "0x137c29fe", "0x2a2d80d1", "0x30f28b7a", "0xa22cb465"]
+    },
+    {
+      "id": 3,
+      "name": "swap_trade",
+      "description": "Asset-exchange intent on DEX or routing venues.",
+      "source_action_family_ids": [3],
+      "source_action_family_names": ["swap"],
+      "example_selectors": ["0x03b87e5f", "0x04e45aaf", "0x2213bc0b", "0x472b43f3", "0xb858183f"]
+    },
+    {
+      "id": 4,
+      "name": "bridge_crosschain",
+      "description": "Cross-chain bridge, relay, deposit, fill, and bridge withdrawal actions.",
+      "source_action_family_ids": [4],
+      "source_action_family_names": ["bridge"],
+      "example_selectors": ["0x07ff8bfe", "0x110560ad", "0x2e378115", "0x541f4f14", "0xdeff4b24"]
+    },
+    {
+      "id": 5,
+      "name": "portfolio_ops",
+      "description": "Position and treasury management: lending, wrapping, LP, and staking/rewards operations.",
+      "source_action_family_ids": [5, 6, 10, 11],
+      "source_action_family_names": ["lending", "wrap", "liquidity", "staking"],
+      "example_selectors": ["0x02c205f0", "0x2dad97d4", "0x2e1a7d4d", "0x219f5d17", "0xf2d2909b"]
+    },
+    {
+      "id": 6,
+      "name": "nft",
+      "description": "NFT movement and lifecycle actions.",
+      "source_action_family_ids": [8, 9],
+      "source_action_family_names": ["nft_transfer", "nft_mint"],
+      "example_selectors": ["0x2eb2c2d6", "0x42842e0e", "0x1f7fdffa", "0x6a627842", "0xf242432a"]
+    },
+    {
+      "id": 7,
+      "name": "meta_execution",
+      "description": "Batching, account abstraction, and generic execution wrappers that hide downstream intent.",
+      "source_action_family_ids": [7, 12, 13],
+      "source_action_family_names": ["multicall", "account_abstraction", "router_generic"],
+      "example_selectors": ["0x1749e1e3", "0x252dba42", "0x765e827f", "0x24856bc3", "0x3593564c"]
+    }
+  ],
+  "source_action_family_to_semibroad": {
+    "0": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "1": { "semibroad_id": 1, "semibroad_name": "value_transfer" },
+    "2": { "semibroad_id": 2, "semibroad_name": "authorization" },
+    "3": { "semibroad_id": 3, "semibroad_name": "swap_trade" },
+    "4": { "semibroad_id": 4, "semibroad_name": "bridge_crosschain" },
+    "5": { "semibroad_id": 5, "semibroad_name": "portfolio_ops" },
+    "6": { "semibroad_id": 5, "semibroad_name": "portfolio_ops" },
+    "7": { "semibroad_id": 7, "semibroad_name": "meta_execution" },
+    "8": { "semibroad_id": 6, "semibroad_name": "nft" },
+    "9": { "semibroad_id": 6, "semibroad_name": "nft" },
+    "10": { "semibroad_id": 5, "semibroad_name": "portfolio_ops" },
+    "11": { "semibroad_id": 5, "semibroad_name": "portfolio_ops" },
+    "12": { "semibroad_id": 7, "semibroad_name": "meta_execution" },
+    "13": { "semibroad_id": 7, "semibroad_name": "meta_execution" },
+    "14": { "semibroad_id": 1, "semibroad_name": "value_transfer" },
+    "15": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" },
+    "16": { "semibroad_id": 0, "semibroad_name": "unknown_opaque" }
+  },
+  "structural_override_map": {
+    "native_transfer": {
+      "source_action_family_id": 14,
+      "semibroad_id": 1,
+      "semibroad_name": "value_transfer"
+    },
+    "contract_empty_calldata": {
+      "source_action_family_id": 15,
+      "semibroad_id": 0,
+      "semibroad_name": "unknown_opaque"
+    },
+    "eoa_data": {
+      "source_action_family_id": 16,
+      "semibroad_id": 0,
+      "semibroad_name": "unknown_opaque"
+    }
+  },
+  "known_ambiguities": [
+    {
+      "selector": "0x23b872dd",
+      "name": "transferFrom",
+      "issue": "The selector appears in ERC20, WETH, and NFT contexts, but the current pipeline only has selector-level labels. It remains in value_transfer for now."
+    },
+    {
+      "selector": "0x24856bc3",
+      "name": "execute",
+      "issue": "Universal router execute is a wrapper over hidden subcommands. It is assigned to meta_execution rather than swap_trade until command decoding is available."
+    },
+    {
+      "selector": "0x3593564c",
+      "name": "execute",
+      "issue": "Same wrapper issue as 0x24856bc3. It should not be forced into swap_trade without subcommand decoding."
+    },
+    {
+      "selector": "0x095ea7b3",
+      "name": "approve",
+      "issue": "Selector appears across ERC20, WETH, NFT, and LP contexts. It remains authorization because the intent is permission-setting across those groups."
+    }
+  ],
+  "recommended_modeling_use": {
+    "input_embedding": "Keep the current fine-grained action_family_id embedding or 17-way taxonomy as context if available.",
+    "prediction_target": "Use the 8-class semibroad taxonomy as the AF head target instead of the current 5-class remap.",
+    "paper_framing": "Describe this as a semantically cleaner semi-broad remap that preserves critical distinctions between value transfer, authorization, swap/bridge, portfolio operations, NFT, and meta-execution."
+  }
+}

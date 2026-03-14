@@ -1,0 +1,12 @@
+{
+  "model_type": "xgb",
+  "feature_set": "enriched",
+  "subsample": 0.9,
+  "reg_lambda": 7,
+  "reg_alpha": 3,
+  "min_child_weight": 20,
+  "max_depth": 16,
+  "learning_rate": 0.05,
+  "gamma": 0.3,
+  "colsample_bytree": 0.6
+}

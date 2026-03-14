@@ -1,0 +1,21 @@
+{
+  "experiment": "threshold",
+  "model_type": "xgb",
+  "feature_set": "enriched",
+  "config_overrides": {
+    "subsample": 0.9,
+    "reg_lambda": 7,
+    "reg_alpha": 3,
+    "min_child_weight": 20,
+    "max_depth": 16,
+    "learning_rate": 0.05,
+    "gamma": 0.3,
+    "colsample_bytree": 0.6
+  },
+  "train_tables": [
+    "project-86010ad2-aca7-4880-9f2.eth_ml.train_enriched_jan_2024"
+  ],
+  "val_table": "project-86010ad2-aca7-4880-9f2.eth_ml.val_enriched_jan_2024",
+  "test_table": "project-86010ad2-aca7-4880-9f2.eth_ml.test_enriched_jan_2024",
+  "seed": 42
+}

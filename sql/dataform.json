@@ -1,0 +1,6 @@
+{
+  "warehouse": "bigquery",
+  "defaultDatabase": "project-86010ad2-aca7-4880-9f2",
+  "defaultSchema": "eth_ml",
+  "assertionSchema": "eth_ml_assertions"
+}

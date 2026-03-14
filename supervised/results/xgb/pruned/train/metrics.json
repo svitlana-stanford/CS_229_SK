@@ -1,0 +1,106 @@
+{
+  "model_type": "xgb",
+  "config": {
+    "subsample": 0.9,
+    "reg_lambda": 7,
+    "reg_alpha": 3,
+    "min_child_weight": 20,
+    "max_depth": 16,
+    "learning_rate": 0.05,
+    "gamma": 0.3,
+    "colsample_bytree": 0.6
+  },
+  "n_features": 41,
+  "features": [
+    "nonce",
+    "hour_of_day",
+    "day_of_week",
+    "nonce_gap",
+    "nonce_velocity",
+    "seconds_since_last_tx",
+    "priority_fee_ratio",
+    "gas_price_to_max_fee_ratio",
+    "base_fee_estimate",
+    "log_gas_price",
+    "log_max_fee_per_gas",
+    "log_value_eth",
+    "is_zero_value",
+    "tx_frequency",
+    "log_seconds_since_last_tx",
+    "burst_indicator",
+    "avg_value_last_5",
+    "std_value_last_5",
+    "avg_gas_price_last_5",
+    "std_gas_price_last_5",
+    "avg_nonce_gap_last_5",
+    "avg_value_last_10",
+    "std_value_last_10",
+    "gas_total",
+    "log_gas_total",
+    "value_per_gas",
+    "priority_fee_ratio_to_max",
+    "to_seen_before",
+    "to_seen_count_log",
+    "to_recency_log",
+    "to_is_top_dest_for_wallet",
+    "is_approval_intent",
+    "is_nft_approval_intent",
+    "spender_seen_before",
+    "spender_seen_count_log",
+    "spender_recency_log",
+    "gas_price_wallet_zscore_last20",
+    "gas_price_wallet_ratio_last20",
+    "sender_unique_dests_so_far",
+    "new_dest_rate_last_10",
+    "dest_concentration"
+  ],
+  "train_rows": 25370565,
+  "val_rows": 7287091,
+  "test_rows": 6181179,
+  "train_time_s": 4733.1,
+  "scale_pos_weight": 84.6564,
+  "val": {
+    "roc_auc": 0.9968521670937334,
+    "pr_auc": 0.8984547785819968,
+    "precision": 0.7393810536262698,
+    "recall": 0.8547629451605855,
+    "f1": 0.7928964102044436,
+    "balanced_accuracy": 0.9254650105887093,
+    "threshold": 0.5,
+    "n_total": 7287091,
+    "n_positive": 91540,
+    "n_predicted_positive": 105825,
+    "confusion_matrix": [
+      [
+        7167971,
+        27580
+      ],
+      [
+        13295,
+        78245
+      ]
+    ]
+  },
+  "test": {
+    "roc_auc": 0.9945653106198924,
+    "pr_auc": 0.9001908188829038,
+    "precision": 0.7489437825904921,
+    "recall": 0.8746629130241518,
+    "f1": 0.8069360053038432,
+    "balanced_accuracy": 0.9357131210030241,
+    "threshold": 0.5,
+    "n_total": 6181179,
+    "n_positive": 67490,
+    "n_predicted_positive": 78819,
+    "confusion_matrix": [
+      [
+        6093901,
+        19788
+      ],
+      [
+        8459,
+        59031
+      ]
+    ]
+  }
+}

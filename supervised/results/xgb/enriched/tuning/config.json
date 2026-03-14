@@ -1,0 +1,12 @@
+{
+  "experiment": "tuning",
+  "model_type": "xgb",
+  "feature_set": "enriched",
+  "config_overrides": {},
+  "train_tables": [
+    "project-86010ad2-aca7-4880-9f2.eth_ml.model_features_v2_jan_2024"
+  ],
+  "val_table": null,
+  "test_table": null,
+  "seed": 42
+}

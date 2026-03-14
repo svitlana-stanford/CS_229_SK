@@ -1,0 +1,9 @@
+{
+  "model_type": "xgb",
+  "feature_set": "baseline",
+  "n_estimators": 50,
+  "max_depth": 6,
+  "learning_rate": 0.1,
+  "subsample": 1.0,
+  "colsample_bytree": 1.0
+}

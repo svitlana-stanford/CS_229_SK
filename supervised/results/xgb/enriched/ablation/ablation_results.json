@@ -1,0 +1,103 @@
+{
+  "model_type": "xgb",
+  "groups": [
+    {
+      "group": "rolling_stats",
+      "n_features": 7,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9918213111659516,
+      "auc_drop": 0.00487448721153827
+    },
+    {
+      "group": "destination_diversity",
+      "n_features": 3,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9951698892462651,
+      "auc_drop": 0.0015259091312247453
+    },
+    {
+      "group": "nonce",
+      "n_features": 3,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9954560889466204,
+      "auc_drop": 0.0012397094308694845
+    },
+    {
+      "group": "temporal_activity",
+      "n_features": 6,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9960032480123291,
+      "auc_drop": 0.0006925503651608045
+    },
+    {
+      "group": "value_behavior",
+      "n_features": 2,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9962903476183079,
+      "auc_drop": 0.00040545075918196893
+    },
+    {
+      "group": "wallet_gas_baseline",
+      "n_features": 2,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9963101710589152,
+      "auc_drop": 0.00038562731857472166
+    },
+    {
+      "group": "interaction",
+      "n_features": 4,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9963719617552559,
+      "auc_drop": 0.00032383662223400833
+    },
+    {
+      "group": "gas_strategy",
+      "n_features": 5,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9964038674081308,
+      "auc_drop": 0.0002919309693590888
+    },
+    {
+      "group": "approval_intent",
+      "n_features": 5,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9964544910745736,
+      "auc_drop": 0.00024130730291627156
+    },
+    {
+      "group": "destination_familiarity",
+      "n_features": 4,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9964956322373771,
+      "auc_drop": 0.00020016614011275635
+    },
+    {
+      "group": "behavioral_change",
+      "n_features": 10,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9965427086010628,
+      "auc_drop": 0.00015308977642713995
+    },
+    {
+      "group": "approval_magnitude",
+      "n_features": 2,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9968318313912966,
+      "auc_drop": -0.0001360330138067134
+    },
+    {
+      "group": "baseline_intent",
+      "n_features": 11,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9969116954413931,
+      "auc_drop": -0.00021589706390323649
+    },
+    {
+      "group": "historical_baselines",
+      "n_features": 2,
+      "full_auc": 0.9966957983774899,
+      "ablated_auc": 0.9972551954517341,
+      "auc_drop": -0.0005593970742442389
+    }
+  ]
+}

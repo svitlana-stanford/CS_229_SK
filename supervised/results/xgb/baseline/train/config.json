@@ -1,0 +1,12 @@
+{
+  "experiment": "train",
+  "model_type": "xgb",
+  "feature_set": "baseline",
+  "config_overrides": {},
+  "train_tables": [
+    "project-86010ad2-aca7-4880-9f2.eth_ml.train_baseline_jan_2024"
+  ],
+  "val_table": "project-86010ad2-aca7-4880-9f2.eth_ml.val_baseline_jan_2024",
+  "test_table": "project-86010ad2-aca7-4880-9f2.eth_ml.test_baseline_jan_2024",
+  "seed": 42
+}
